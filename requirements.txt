@@ -1,0 +1,10 @@
+# Discord Bot
+discord.py>=2.3.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# OpenAI API
+openai>=1.0.0
+
+
